@@ -1,0 +1,14 @@
+packages/react-widgets/src/DropdownListInput.tsx
+  h_60217558a7e2ad 47,113,128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.10",
+  "base_commit_sha": "708f19c6b9e2299a39acf3c684a3894e261517bd",
+  "prompts": {},
+  "humans": {
+    "h_60217558a7e2ad": {
+      "author": "matéo! <6matbub@gmail.com>"
+    }
+  }
+}
