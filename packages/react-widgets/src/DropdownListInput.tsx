@@ -44,6 +44,7 @@ const DropdownListInput = React.forwardRef(function <TDataItem>(
     renderValue,
     disabled,
     readOnly,
+    props,
   }: Props<TDataItem>,
   ref: React.Ref<DropdownInputHandle>,
 ) {
@@ -109,6 +110,7 @@ const DropdownListInput = React.forwardRef(function <TDataItem>(
           onAnimationStart={handleAutofillDetect}
           aria-hidden={!autofilling}
           className={cn('rw-detect-autofill', !autofilling && 'rw-sr')}
+          {...props}
         />
       )}
       <>
@@ -123,6 +125,7 @@ const DropdownListInput = React.forwardRef(function <TDataItem>(
             value={searchTerm || ''}
             size={(searchTerm || '').length + 2}
             onChange={onSearch}
+            {...props}
           />
         )}
         {!searchTerm && (
